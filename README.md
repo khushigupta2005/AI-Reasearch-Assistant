@@ -79,3 +79,17 @@ It retrieves relevant information using FAISS and Sentence Transformers and gene
 ## 👩‍💻 Conclusion
 
 This project demonstrates the practical use of NLP, semantic search, vector databases, and language models to simplify research paper exploration and information retrieval.
+
+## Chatbot Screenshots
+
+### Screenshot 1
+![Chatbot Screenshot 1](sample_data.xlsx.png)
+
+### Screenshot 2
+![Chatbot Screenshot 2](sample_data2.xlsx.png)
+
+### Screenshot 3
+![Chatbot Screenshot 3](sample_data3.xlsx.png)
+
+### Screenshot 4
+![Chatbot Screenshot 4](sample_data4.xlsx.png)
